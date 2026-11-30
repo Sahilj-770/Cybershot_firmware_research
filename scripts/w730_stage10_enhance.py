@@ -1,9 +1,10 @@
 """Stage 10 non-invasive enhancement toolkit for Sony DSC-W730 media.
 
-Provides three safe, zero-camera-modification workflows using Python stdlib + FFmpeg:
-  1. preview       - Extract lossless embedded 1440x1080 MPImage2 from MPF JPEG.
-  2. stack-burst   - Align and temporally average N burst stills via FFmpeg vidstab + tmix.
-  3. enhance-video - 2-pass vidstab + hqdn3d + unsharp cleanup for DSC-W730 720p MP4s.
+Provides safe, zero-camera-modification workflows using Python stdlib + FFmpeg:
+  1. preview          - Extract lossless embedded 1440x1080 MPImage2 from MPF JPEG.
+  2. stack-burst      - Align and temporally average N burst stills via FFmpeg vidstab + tmix.
+  3. enhance-video    - 2-pass vidstab + hqdn3d + unsharp cleanup for DSC-W730 720p MP4s.
+  4. restore-lowlight - Despeckle, 2D-FFT/chroma denoise, and neutralize long-exp shadow cast.
 """
 
 from __future__ import annotations
@@ -15,7 +16,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from jpeg_forensics import parse_jpeg_stream
+from jpeg_forensics import decode_w730_telemetry, extract_sony_makernote, parse_jpeg_stream
 
 
 def _run(cmd: list[str], cwd: Path | None = None) -> None:
@@ -99,6 +100,42 @@ def enhance_video(src: Path, dst: Path, shakiness: int = 5, smoothing: int = 12,
         )
 
 
+def _needs_shadow_neutralize(src: Path, mode: str) -> bool:
+    if mode == "always":
+        return True
+    if mode == "off":
+        return False
+    # Auto mode: require both 0x9408[0x55]==1 and high ISO (>=1600); 1.0s ISO 80 has mode55=1 but neutral dark floor
+    data = src.read_bytes()
+    if data[:2] != b"\xff\xd8":
+        return False
+    tel = decode_w730_telemetry(extract_sony_makernote(parse_jpeg_stream(data, 0)["app1_exif"]))
+    return tel.get("0x9408", {}).get("long_exp_mode_0x55") == 1 and tel.get("0x9401", {}).get("effective_iso", 0) >= 1600
+
+
+def restore_lowlight(src: Path, dst: Path, sigma: float = 10.0, neutralize: str = "auto") -> bool:
+    """Despeckle spikes, FFT+chroma denoise, and fix W730 ISO-3200 long-exp shadow cast."""
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise FileNotFoundError("ffmpeg executable not found on PATH")
+    fix_shadows = _needs_shadow_neutralize(src, neutralize)
+    filters = [
+        "removegrain=m0=2:m1=2:m2=2",
+        f"fftdnoiz=sigma={sigma}:amount=0.85:block=32:overlap=0.5",
+        "chromanr=thres=18:sizew=7:sizeh=7",
+    ]
+    if fix_shadows:
+        # Calibrated across DSC00485/486 and EXP-006 (DSC00493..497) long-exposure ISO 3200 shadow bias
+        filters.extend(["format=rgb24", "colorbalance=rs=-0.045:gs=0.044:bs=-0.064:pl=0", "format=yuv422p"])
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    cmd = [ffmpeg, "-y", "-hide_banner", "-i", str(src.resolve()), "-vf", ",".join(filters)]
+    if dst.suffix.lower() in (".jpg", ".jpeg"):
+        cmd.extend(["-q:v", "2"])
+    cmd.extend(["-frames:v", "1", "-update", "1", str(dst.resolve())])
+    _run(cmd)
+    return fix_shadows
+
+
 def run_self_test() -> None:
     ffmpeg = shutil.which("ffmpeg")
     assert ffmpeg, "ffmpeg required for self-test"
@@ -131,6 +168,34 @@ def run_self_test() -> None:
         _run([ffmpeg, "-y", "-hide_banner", "-f", "lavfi", "-i", "testsrc=size=128x72:rate=30:duration=0.4", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(v_in)])
         enhance_video(v_in, v_out, smoothing=3)
         assert v_out.exists() and v_out.stat().st_size > 500
+
+        # 4) restore-lowlight test + ISO80/3200 mode55 auto-gating regression check
+        restored = tmp / "restored.jpg"
+        assert restore_lowlight(mpf, restored, sigma=8.0, neutralize="auto") is False
+        assert restore_lowlight(frames[0], restored, sigma=8.0, neutralize="always") is True
+        sof = parse_jpeg_stream(restored.read_bytes(), 0)["sof"]
+        assert sof["width"] == 64 and sof["height"] == 64
+
+        import struct as _st
+        enc249 = lambda raw: bytes((p * p * p) % 249 if p < 249 else p for p in raw)
+        def make_mn_jpg(gain_q8: int, m55: int) -> bytes:
+            b1 = bytearray(2832); _st.pack_into(">hh", b1, 0xA20, gain_q8, gain_q8); _st.pack_into(">Hh", b1, 0xA34, 30, 0)
+            b8 = bytearray(700); b8[0x55] = m55
+            p1, p8 = enc249(b1), enc249(b8)
+            tiff_hdr = b"II\x2a\x00\x08\x00\x00\x00"
+            ifd0 = _st.pack("<HHHI", 1, 0x8769, 4, 1) + _st.pack("<I", 26) + b"\x00\x00\x00\x00"
+            mn_off = 44; mn_len = 12 + 2 + 2 * 12 + 4 + len(p1) + len(p8)
+            exif_ifd = _st.pack("<HHHI", 1, 0x927C, 7, mn_len) + _st.pack("<I", mn_off) + b"\x00\x00\x00\x00"
+            v1_off = mn_off + 12 + 2 + 24 + 4; v8_off = v1_off + len(p1)
+            mn_ifd = b"SONY DSC \x00\x00\x00" + _st.pack("<H", 2) + _st.pack("<HHII", 0x9401, 7, len(p1), v1_off) + _st.pack("<HHII", 0x9408, 7, len(p8), v8_off) + b"\x00\x00\x00\x00"
+            app1_body = b"Exif\x00\x00" + tiff_hdr + ifd0 + exif_ifd + mn_ifd + p1 + p8
+            app1 = b"\xff\xe1" + _st.pack(">H", len(app1_body) + 2) + app1_body
+            return b"\xff\xd8" + app1 + sof0 + sos + b"\xff\xd9"
+
+        j_iso80 = tmp / "iso80_m55.jpg"; j_iso80.write_bytes(make_mn_jpg(85, 1))
+        j_iso3200 = tmp / "iso3200_m55.jpg"; j_iso3200.write_bytes(make_mn_jpg(-1280, 1))
+        assert _needs_shadow_neutralize(j_iso80, "auto") is False
+        assert _needs_shadow_neutralize(j_iso3200, "auto") is True
     print("self-test passed")
 
 
@@ -153,6 +218,12 @@ def main() -> int:
     p_vid.add_argument("dst", type=Path)
     p_vid.add_argument("--smoothing", type=int, default=12)
 
+    p_low = sub.add_parser("restore-lowlight", help="Despeckle and denoise W730 high-ISO/long-exp stills.")
+    p_low.add_argument("src", type=Path)
+    p_low.add_argument("dst", type=Path)
+    p_low.add_argument("--sigma", type=float, default=10.0)
+    p_low.add_argument("--neutralize", choices=["auto", "always", "off"], default="auto")
+
     args = ap.parse_args()
     if args.test:
         run_self_test()
@@ -168,6 +239,10 @@ def main() -> int:
     if args.cmd == "enhance-video":
         enhance_video(args.src, args.dst, smoothing=args.smoothing)
         print(f"Enhanced video -> {args.dst}")
+        return 0
+    if args.cmd == "restore-lowlight":
+        fixed = restore_lowlight(args.src, args.dst, sigma=args.sigma, neutralize=args.neutralize)
+        print(f"Restored still (shadow_neutralize={fixed}) -> {args.dst}")
         return 0
 
     ap.print_help()

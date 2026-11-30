@@ -32,6 +32,22 @@
 | **EV-024** | Stage 2/4 | `photos` | `evidence/photos/DSC00486.JPG` | `2A605D092100FA464266777977E0FD90FA027F5BBB80A87A80453C303B88D3AA` | Controlled test still (`Program AE` + `+2 EV`, `1.0 s`, `f/3.3`, `ISO 3200`, `4.5 mm`, `6,661,633 B`). Immutable. |
 | **EV-025** | Stage 4 | `exif` | `evidence/exif/DSC00478_00486_exiftool.json` | `F8E2641761EE278FD3B6217836F7152C055E90C0B623046EE7010AE27BB553C6` | Full `exiftool -a -u -G1 -H -json` dump for `DSC00478`–`DSC00486`. Immutable. |
 | **EV-026** | Stage 5 | `usb` | `evidence/usb/scsi_storage_054c_0704.json` | `8ADF1CE1DFDED2B392F76867C708CF14AE7B73D722F550C98852BD94D603D5CB` | Read-only `IOCTL_STORAGE_QUERY_PROPERTY`, `DISK_GEOMETRY_EX`, and 512-byte FAT VBR inspection across `E:\`, `F:\`, `G:\`. Immutable. |
+| **EV-027** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00487.JPG` | `D01522FD89894F21F670DF91322C0F1017E1D1CFCA778E0759DF11994680A4BB` | Dark capture (`Program AE` + `+2 EV`, `1.0 s`, `f/3.3`, `ISO 80`). Immutable. |
+| **EV-028** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00488.JPG` | `3BAF129A5867AFA5906C060065C258E0315330B6147A5A154084F72D278F07F1` | Dark capture (`Program AE` + `+2 EV`, `1.0 s`, `f/3.3`, `ISO 80`). Immutable. |
+| **EV-029** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00489.JPG` | `3090321BD03F040C3C74BFA9FF11BC1F9AC509EBE43E745A9E1FA5E84B51F619` | Dark capture (`Program AE` + `+2 EV`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-030** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00490.JPG` | `B7047EE4298DB606749F8EF9AB28B7F30C7E1EC3EE9C333ABE05F27B3ECEBA55` | Dark capture (`Program AE` + `+2 EV`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-031** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00491.JPG` | `75385DA4118EA6AE1C32903BDE25D3411F8159B7E55F577040D8A89A7C8B152A` | Dark capture (`Program AE`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-032** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00492.JPG` | `30A95ABBC76889611EC949DBB1B95592E09F8BB1C6FAD16820CF84D0C17ADB1A` | Intermediate test (`Program AE`, `1/4 s`, `f/3.3`, `ISO 800`). Immutable. |
+| **EV-033** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00493.JPG` | `4B7BD49079096E97ADD22A25E53404AB57E4F44A15F4312FBF758A4FB05668DB` | Static burst frame 1/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-034** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00494.JPG` | `4365516CB12FAE3DE8925425C56C4BC7B203F27FEF2D982920C3D0F1A5139289` | Static burst frame 2/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-035** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00495.JPG` | `1F7C2466B6B63F0724C624B7CFB08580F0E2D221B01B159CDAE215F4BE88C9F2` | Static burst frame 3/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-036** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00496.JPG` | `7C409AE5BAA52C6675BD4A80B833E1EF0645DFE5DF5DCCC34CC89C6590BAA7BC` | Static burst frame 4/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-037** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00497.JPG` | `F76C68B9E071E5E258844BED89077C674704D5529B6796E88A6430CF864735B3` | Static burst frame 5/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 3200`). Immutable. |
+| **EV-038** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00498.JPG` | `B95CD529656F34FD45C48017C9B83CDA4E580823BBCFCF79DDDB6A1478B7FB0D` | Static burst frame 1/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 80`). Immutable. |
+| **EV-039** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00499.JPG` | `0EEB6FF5BC598938A7FF044D21CB73181518C00FB9DFF7C852531A1A3B494DC7` | Static burst frame 2/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 80`). Immutable. |
+| **EV-040** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00500.JPG` | `DB0F54564382A9D6E1328B6D2467CFA34FFAC08FB316832E2FE396C8BC59585A` | Static burst frame 3/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 80`). Immutable. |
+| **EV-041** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00501.JPG` | `8F627CC7C3CAA71C43F3CE81646BC01FEDE977FC38562F57D429368819900A62` | Static burst frame 4/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 80`). Immutable. |
+| **EV-042** | EXP-006 | `photos` | `evidence/photos/exp006/DSC00502.JPG` | `43C3852DEEB8CD30DC253F61FD2F704C850A9B8673485309CC69E6786314FBB7` | Static burst frame 5/5 (`Program AE`, `1.0 s`, `f/3.3`, `ISO 80`). Immutable. |
 
 ## Expected Next Additions
 - `evidence/usb/` — Optional passive `Wireshark`/`USBPcap` `.pcapng` traces of `054C:0704` (`0x83` Interrupt IN / SCSI `INQUIRY`).

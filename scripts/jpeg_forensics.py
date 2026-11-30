@@ -194,6 +194,43 @@ def extract_sony_makernote(tiff: bytes) -> dict[str, str]:
     return blocks
 
 
+def decode_w730_telemetry(mn: dict[str, str]) -> dict[str, Any]:
+    """Decode validated DSC-W730 telemetry fields from Sony MakerNote blocks."""
+    out: dict[str, Any] = {}
+    if "0x9401" in mn:
+        d1 = decrypt_sony_249(bytes.fromhex(mn["0x9401"]))
+        if len(d1) >= 0xA38:
+            gain_a, gain_b = struct.unpack_from(">hh", d1, 0xA20)
+            vd_ticks, gain_trim = struct.unpack_from(">Hh", d1, 0xA34)
+            grid = d1[0x100:0x163]
+            out["0x9401"] = {
+                "gain_q8_pair": [gain_a, gain_b],
+                "effective_iso": round(100.0 * (2.0 ** (-gain_a / 256.0)), 2),
+                "vd_ticks_1_30s": vd_ticks,
+                "gain_trim_q8": gain_trim,
+                "radial_grid_11x9": {"corner": grid[0], "center": grid[49], "sum": sum(grid)},
+                "flash_flag_0x980": d1[0x980],
+                "iso_step_0x982": d1[0x982],
+            }
+    if "0x9408" in mn:
+        d8 = decrypt_sony_249(bytes.fromhex(mn["0x9408"]))
+        if len(d8) >= 700:
+            out["0x9408"] = {
+                "long_exp_mode_0x55": d8[0x55],
+                "tail_words_664": list(struct.unpack_from(">4H", d8, 664)),
+                "tail_signed_676": list(struct.unpack_from(">6h", d8, 676)),
+                "tail_curve_688": list(d8[688:698]),
+            }
+    if "0x3000" in mn:
+        d3 = bytes.fromhex(mn["0x3000"])
+        if len(d3) >= 0x44 and d3[:2] == b"MM":
+            out["0x3000"] = {
+                "face_offset": struct.unpack_from(">H", d3, 2)[0],
+                "module_tag": d3[0x34:0x44].split(b"\x00", 1)[0].decode("ascii", errors="replace"),
+            }
+    return out
+
+
 def analyze_files(paths: list[Path]) -> dict[str, Any]:
     per_file: list[dict[str, Any]] = []
     block_series: dict[str, list[tuple[str, bytes]]] = {}
@@ -231,6 +268,7 @@ def analyze_files(paths: list[Path]) -> dict[str, Any]:
                 ),
                 "trailing_bytes_after_final_eoi": trailing,
                 "makernote_block_lengths": {k: len(v) // 2 for k, v in mn.items()},
+                "decoded_w730_telemetry": decode_w730_telemetry(mn),
             }
         )
 
@@ -290,6 +328,27 @@ def run_self_test() -> None:
     mn = extract_sony_makernote(hdr + ifd0 + exif_ifd + mn_blob)
     assert mn["0x9400"] == payload.hex()
     assert decrypt_sony_249(bytes.fromhex("3405f2d1")).hex() == "d00ed1dd"
+
+    # Synthetic decoded MakerNote telemetry check
+    b9401 = bytearray(2832)
+    b9401[0x100:0x163] = bytes([8] * 99)
+    b9401[0x131] = 128
+    b9401[0x980], b9401[0x982] = 1, 0x1C
+    struct.pack_into(">hh", b9401, 0xA20, -297, -297)
+    struct.pack_into(">Hh", b9401, 0xA34, 19, -565)
+    b9408 = bytearray(700)
+    b9408[0x55] = 1
+    struct.pack_into(">4H", b9408, 664, 99, 115, 0, 0x5BEB)
+    struct.pack_into(">6h", b9408, 676, -17, 44, 44, -14, 144, 14)
+    b9408[688:698] = bytes([128, 128, 118, 126, 137, 131, 125, 167, 162, 153])
+    b3000 = bytearray(328)
+    b3000[0:4] = b"MM\x00\x5e"
+    b3000[0x34:0x3C] = b"THm2110\x00"
+    enc = lambda raw: bytes((p * p * p) % 249 if p < 249 else p for p in raw).hex()
+    dec = decode_w730_telemetry({"0x9401": enc(b9401), "0x9408": enc(b9408), "0x3000": bytes(b3000).hex()})
+    assert dec["0x9401"]["effective_iso"] == 223.48 and dec["0x9401"]["vd_ticks_1_30s"] == 19
+    assert dec["0x9401"]["radial_grid_11x9"]["center"] == 128 and dec["0x9408"]["long_exp_mode_0x55"] == 1
+    assert dec["0x3000"]["face_offset"] == 94 and dec["0x3000"]["module_tag"] == "THm2110"
     print("self-test passed")
 
 

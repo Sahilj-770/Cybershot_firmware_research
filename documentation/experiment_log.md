@@ -139,6 +139,20 @@ All experiments must be logged with the structured template below. Do not execut
 - **Confidence:** `CONFIRMED` for `--test`, `MPImage2` extraction, and `MAH00477` processing metrics; real-scene burst IQ gain requires a multi-frame static-scene burst capture.
 - **Follow-up:** Maintain Stage 7/8/11 safety gates unless complete `9-834-709-11` schematics or a donor `SY-1005` PCB become available.
 
+## [COMPLETED] EXP-006: Dark-Frame Floor, Hot-Pixel Persistence & Static-Burst Benchmark (`DSC00487`–`DSC00502`)
+- **Objective:** Measure exact CCD/ISP zero-light dark floor across `ISO 80`, `ISO 800`, and `ISO 3200`, check fixed hot-pixel persistence across independent `1.0 s ISO 3200` frames, verify MakerNote `0x9408[0x55]` / `0x9401` behavior at `1.0 s ISO 80` and `1/4 s ISO 800`, and benchmark 5-frame Stage 10 `stack-burst` vs `restore-lowlight`.
+- **Hardware/software requirements:** Unmodified camera in Mass Storage mode (`E:\` read-only copy), `ExifTool 13.64`, `scripts/jpeg_forensics.py`, `scripts/w730_stage10_enhance.py`, host Python `numpy`/`PIL`.
+- **Risk assessment:** `Safe` — optical captures with `Program AE`, read-only USB copy into `evidence/photos/exp006/`.
+- **Procedure:**
+  1. Copied `DSC00487`–`DSC00502` (`EV-027`–`EV-042`) read-only from `E:\DCIM\100MSDCF\`, verified SHA-256 and ExifTool metadata (`487–488`: `ISO 80 1 s`; `489–491`: `ISO 3200 1 s`; `492`: `ISO 800 1/4 s`; `493–497`: 5× `ISO 3200 1 s`; `498–502`: 5× `ISO 80 1 s`).
+  2. Evaluated 3-frame dark mean (`489–491`) vs 5-frame burst mean (`493–497`), unlit bottom-right quadrant (`rows 2300..3400, cols 2300..4550`, where `ISO 80 == [0,0,0]`), MakerNote fields, and `stack-burst` + `restore-lowlight`.
+- **Actual result:**
+  - `TL_256` showed a mild external room/stray-light corner signal scaling with gain (`ISO 80`: `[3.2,4.3,5.6]` -> `ISO 3200`: `[149.4,144.7,115.8]`, shifting between `489` and `493` `max_abs_block_diff=94.14`), whereas bottom-right (`BR_ROI`) received zero light (`ISO 80 = [0.0,0.0,0.0]`).
+  - In `BR_ROI` (`ISO 3200 1.0 s`), zero-light dark floor sits at `[22.2, 8.4, 30.1]` (`R-G=+13.83, B-G=+21.70`, `G==0` `17.4%`); in `489–491` `0` spikes (`>20 DN` mean) overlap with `493–497` (`1` overlap in bottom half at `>15 DN`).
+  - `DSC00487/498` (`ISO 80 1.0 s`) also flipped `0x9408[0x55]=1` and `sum11x9=2860` despite `[0,0,0]` unlit shadows, triggering an auto-gating fix in `_needs_shadow_neutralize` to require both `mode55==1` and `effective_iso >= 1600`.
+  - Combined `stack-burst` + `restore-lowlight --sigma 5 --neutralize always` on `493–497` reduced full-frame `spikes>40` `822 -> 0`, `HP_MAD` `4.28 -> 0.38`, `BR_ROI` `std` `[9.04,8.37,9.07] -> [3.41,2.50,3.09]`, `G==0` `17.4% -> 0.0%`, and shadow bias `+13.83/+21.70 -> -0.77/+1.54`.
+- **Confidence:** `CONFIRMED`.
+
 ---
 
 ## Experiment Template (Copy for Future Runs)
