@@ -1,0 +1,5031 @@
+﻿[{
+  "SourceFile": "./evidence/photos/DSC00478.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00478.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.7 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:23:56+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:36+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:23:53"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": "1/30"
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 200
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:23:53"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:23:53"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "Auto, Fired, Return detected"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:23:53"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 10 00 ff 00 00 00 1d 0c 91 00 00 00 8f 10 19 10 34 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 01 01 04 02 00 00 00 00 00 00 00 ff 00 6c 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 02 3b 02 47 01 cf 01 d2 02 34 02 23 01 f8 01 f7 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Auto"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Multi"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "On"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:23:53"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7386
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7386 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 5929855
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 738437
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 5929855
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 738437 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": "1/30"
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": 7.4
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00479.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00479.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.7 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:24:26+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:38+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:23"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": "1/30"
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 250
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:24:23"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:24:23"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "Auto, Fired, Return detected"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:24:23"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 00 00 00 00 00 00 1d 0c 41 00 00 00 8f 10 19 10 7b 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 01 01 04 02 00 00 00 00 00 00 00 ff 00 49 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 00 a0 00 9b 00 a3 00 9e 00 b3 00 ae 00 b3 00 cb 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Auto"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Multi"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "On"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:23"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7320
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7320 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 5985862
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 742969
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 5985862
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 742969 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": "1/30"
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": 7.0
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00480.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00480.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.2 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:24:40+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:39+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:39"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": "1/30"
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 80
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:24:39"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:24:39"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "On, Return detected"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:24:39"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 14 00 00 00 00 00 1d 0c 48 00 00 00 8f 10 19 10 68 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 00 00 00 01 00 00 00 00 00 00 00 ff 00 05 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 01 53 01 77 01 95 01 ab 01 d7 02 00 02 32 02 7f 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Program AE"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Multi"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "Off"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:39"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7325
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7325 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 5471665
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 741959
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 5471665
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 741959 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": "1/30"
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": 8.7
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00481.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00481.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.8 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:24:50+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:40+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:47"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": "1/30"
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 100
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:24:47"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:24:47"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "On, Return detected"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:24:47"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 00 00 00 00 00 00 1d 0c 6c 00 00 00 8f 10 19 11 32 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 00 00 00 01 00 00 00 00 00 00 00 ff 00 28 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 02 8d 02 97 02 e6 03 35 03 0b 02 f1 02 b3 02 a9 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Program AE"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Center"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "Off"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:47"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7398
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7398 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 6034925
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 749013
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 6034925
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 749013 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": "1/30"
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": 8.4
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00482.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00482.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.7 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:24:58+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:44+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:57"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": "1/30"
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 200
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:24:57"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:24:57"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "On, Return detected"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:24:57"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 14 00 00 00 00 00 1d 0c 8d 00 00 00 8f 10 19 11 25 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 00 00 00 01 00 00 00 00 00 00 00 ff 00 04 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 01 3b 01 3e 01 60 01 95 01 a0 01 d5 01 b7 01 92 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Program AE"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Center"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "Off"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:24:57"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7340
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7340 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 5982895
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 745747
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 5982895
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 745747 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": "1/30"
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": 7.4
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00483.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00483.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.5 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:25:10+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:47+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:25:08"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": "1/30"
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 400
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:25:08"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:25:08"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "On, Return detected"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:25:08"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 14 00 00 00 00 00 1d 0c 73 00 00 00 8f 10 19 11 ed 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 00 00 00 01 00 00 00 00 00 00 00 ff 00 02 00 00 f[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 01 a2 01 ab 01 aa 01 c1 01 29 01 2b 01 29 01 32 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Program AE"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Multi"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "Off"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:25:08"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7307
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7307 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 5859456
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 677653
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 5859456
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 677653 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": "1/30"
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": 6.4
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00484.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00484.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "4.9 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:25:22+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:50+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:25:19"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": "1/80"
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 3200
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:25:19"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:25:19"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "On, Return detected"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:25:19"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 00 00 00 00 00 00 1d 0c 1b 00 00 00 8f 10 19 10 14 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 00 00 00 01 00 00 00 00 00 00 00 ff 00 59 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 01 73 01 84 01 86 01 8c 01 9e 01 c1 01 e3 01 eb 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Program AE"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Multi"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "Off"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:25:19"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7295
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7295 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 4400116
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 526631
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 4400116
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 526631 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": "1/80"
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": 4.8
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00485.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00485.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.7 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:25:52+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:51+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:25:49"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": 0.6
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 3200
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:25:49"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:25:49"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": 0
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "Off, Did not fire"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Auto"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:25:49"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 00 00 00 00 00 00 3b 0b d0 00 00 00 8f 10 19 12 02 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 00 00 00 01 00 00 00 00 00 00 00 ff 00 05 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 00 58 00 6b 00 79 00 8d 00 94 00 86 00 80 00 81 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Program AE"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Center"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "Off"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:25:49"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7319
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7319 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 5999328
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 744700
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 5999328
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 744700 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": 0.6
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": -0.9
+  }
+},
+{
+  "SourceFile": "./evidence/photos/DSC00486.JPG",
+  "ExifTool:ExifToolVersion": {
+    "id": "ExifToolVersion",
+    "val": 13.64
+  },
+  "System:FileName": {
+    "id": "FileName",
+    "val": "DSC00486.JPG"
+  },
+  "System:Directory": {
+    "id": "Directory",
+    "val": "./evidence/photos"
+  },
+  "System:FileSize": {
+    "id": "FileSize",
+    "val": "6.7 MB"
+  },
+  "System:FileModifyDate": {
+    "id": "FileModifyDate",
+    "val": "2026:11:30 19:26:28+05:30"
+  },
+  "System:FileAccessDate": {
+    "id": "FileAccessDate",
+    "val": "2026:11:30 19:38:15+05:30"
+  },
+  "System:FileCreateDate": {
+    "id": "FileCreateDate",
+    "val": "2026:11:30 19:37:54+05:30"
+  },
+  "System:FilePermissions": {
+    "id": "FilePermissions",
+    "val": "-r--r--r--"
+  },
+  "File:FileType": {
+    "id": "FileType",
+    "val": "JPEG"
+  },
+  "File:FileTypeExtension": {
+    "id": "FileTypeExtension",
+    "val": "jpg"
+  },
+  "File:MIMEType": {
+    "id": "MIMEType",
+    "val": "image/jpeg"
+  },
+  "File:ExifByteOrder": {
+    "id": "ExifByteOrder",
+    "val": "Big-endian (Motorola, MM)"
+  },
+  "File:ImageWidth": {
+    "id": "ImageWidth",
+    "val": 4608
+  },
+  "File:ImageHeight": {
+    "id": "ImageHeight",
+    "val": 3456
+  },
+  "File:EncodingProcess": {
+    "id": "EncodingProcess",
+    "val": "Baseline DCT, Huffman coding"
+  },
+  "File:BitsPerSample": {
+    "id": "BitsPerSample",
+    "val": 8
+  },
+  "File:ColorComponents": {
+    "id": "ColorComponents",
+    "val": 3
+  },
+  "File:YCbCrSubSampling": {
+    "id": "YCbCrSubSampling",
+    "val": "YCbCr4:2:2 (2 1)"
+  },
+  "IFD0:ImageDescription": {
+    "id": "0x010e",
+    "val": "                               "
+  },
+  "IFD0:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD0:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD0:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD0:XResolution": {
+    "id": "0x011a",
+    "val": 350
+  },
+  "IFD0:YResolution": {
+    "id": "0x011b",
+    "val": 350
+  },
+  "IFD0:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD0:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:26:25"
+  },
+  "IFD0:YCbCrPositioning": {
+    "id": "0x0213",
+    "val": "Co-sited"
+  },
+  "ExifIFD:ExposureTime": {
+    "id": "0x829a",
+    "val": 1
+  },
+  "ExifIFD:FNumber": {
+    "id": "0x829d",
+    "val": 3.3
+  },
+  "ExifIFD:ExposureProgram": {
+    "id": "0x8822",
+    "val": "Program AE"
+  },
+  "ExifIFD:ISO": {
+    "id": "0x8827",
+    "val": 3200
+  },
+  "ExifIFD:ExifVersion": {
+    "id": "0x9000",
+    "val": "0230"
+  },
+  "ExifIFD:DateTimeOriginal": {
+    "id": "0x9003",
+    "val": "2026:11:30 19:26:25"
+  },
+  "ExifIFD:CreateDate": {
+    "id": "0x9004",
+    "val": "2026:11:30 19:26:25"
+  },
+  "ExifIFD:ComponentsConfiguration": {
+    "id": "0x9101",
+    "val": "Y, Cb, Cr, -"
+  },
+  "ExifIFD:CompressedBitsPerPixel": {
+    "id": "0x9102",
+    "val": 4
+  },
+  "ExifIFD:ExposureCompensation": {
+    "id": "0x9204",
+    "val": "+2"
+  },
+  "ExifIFD:MaxApertureValue": {
+    "id": "0x9205",
+    "val": 3.3
+  },
+  "ExifIFD:MeteringMode": {
+    "id": "0x9207",
+    "val": "Multi-segment"
+  },
+  "ExifIFD:LightSource": {
+    "id": "0x9208",
+    "val": "Unknown"
+  },
+  "ExifIFD:Flash": {
+    "id": "0x9209",
+    "val": "Off, Did not fire"
+  },
+  "ExifIFD:FocalLength": {
+    "id": "0x920a",
+    "val": "4.5 mm"
+  },
+  "ExifIFD:FlashpixVersion": {
+    "id": "0xa000",
+    "val": "0100"
+  },
+  "ExifIFD:ColorSpace": {
+    "id": "0xa001",
+    "val": "sRGB"
+  },
+  "ExifIFD:ExifImageWidth": {
+    "id": "0xa002",
+    "val": 4608
+  },
+  "ExifIFD:ExifImageHeight": {
+    "id": "0xa003",
+    "val": 3456
+  },
+  "ExifIFD:FileSource": {
+    "id": "0xa300",
+    "val": "Digital Camera"
+  },
+  "ExifIFD:SceneType": {
+    "id": "0xa301",
+    "val": "Directly photographed"
+  },
+  "ExifIFD:CustomRendered": {
+    "id": "0xa401",
+    "val": "Normal"
+  },
+  "ExifIFD:ExposureMode": {
+    "id": "0xa402",
+    "val": "Manual"
+  },
+  "ExifIFD:WhiteBalance": {
+    "id": "0xa403",
+    "val": "Auto"
+  },
+  "ExifIFD:SceneCaptureType": {
+    "id": "0xa406",
+    "val": "Standard"
+  },
+  "ExifIFD:Contrast": {
+    "id": "0xa408",
+    "val": "Normal"
+  },
+  "ExifIFD:Saturation": {
+    "id": "0xa409",
+    "val": "Normal"
+  },
+  "ExifIFD:Sharpness": {
+    "id": "0xa40a",
+    "val": "Normal"
+  },
+  "Sony:Sony_0x2000": {
+    "id": "0x2000",
+    "val": 0
+  },
+  "Sony:HDR": {
+    "id": "0x200a",
+    "val": "Off; Uncorrected image"
+  },
+  "Sony:FaceInfoOffset": {
+    "id": "0x0002",
+    "val": 94
+  },
+  "Sony:SonyDateTime": {
+    "id": "0x0006",
+    "val": "2026:11:30 19:26:25"
+  },
+  "Sony:SonyImageHeight": {
+    "id": "0x001a",
+    "val": 4608
+  },
+  "Sony:SonyImageWidth": {
+    "id": "0x001c",
+    "val": 3456
+  },
+  "Sony:FacesDetected": {
+    "id": "0x0030",
+    "val": 0
+  },
+  "Sony:FaceInfoLength": {
+    "id": "0x0032",
+    "val": 9
+  },
+  "Sony:MetaVersion": {
+    "id": "0x0034",
+    "val": "THm211000000000"
+  },
+  "Sony:CreativeStyle": {
+    "id": "0xb020",
+    "val": "Standard"
+  },
+  "Sony:Sony_0x9400": {
+    "id": "0x9400",
+    "val": "dd 01 01 00 00 00 00 00 01 00 04 04 11 12 20 00 ff 85 f[...]"
+  },
+  "Sony:Sony_0x9402": {
+    "id": "0x9402",
+    "val": "0e 00 00 00 00 00 00 3b 0b d0 00 00 00 8f 10 19 11 7e 1[...]"
+  },
+  "Sony:CameraTemperature": {
+    "id": "0x0005",
+    "val": "13 C"
+  },
+  "Sony:Sony_0x9404": {
+    "id": "0x9404",
+    "val": "d0 ff 00 00 00 01 00 00 00 00 00 00 00 ff 00 ff 00 00 1[...]"
+  },
+  "Sony:Sony_0x9405": {
+    "id": "0x9405",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9406": {
+    "id": "0x9406",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Sony_0x9407": {
+    "id": "0x9407",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x9408": {
+    "id": "0x9408",
+    "val": "d1 00 18 45 0a 50 17 26 0a b2 17 a5 0a a6 0f 0b 10 45 0[...]"
+  },
+  "Sony:Sony_0x9409": {
+    "id": "0x9409",
+    "val": "d0 ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940a": {
+    "id": "0x940a",
+    "val": "d1 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940b": {
+    "id": "0x940b",
+    "val": "d0 00 01 3f 01 30 01 4e 01 4a 01 88 01 bb 02 0f 01 b2 0[...]"
+  },
+  "Sony:Sony_0x940c": {
+    "id": "0x940c",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff f[...]"
+  },
+  "Sony:Sony_0x940d": {
+    "id": "0x940d",
+    "val": "d0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0[...]"
+  },
+  "Sony:Sony_0x940e": {
+    "id": "0x940e",
+    "val": "ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff"
+  },
+  "Sony:Macro": {
+    "id": "0xb040",
+    "val": "Off"
+  },
+  "Sony:ExposureMode": {
+    "id": "0xb041",
+    "val": "Program AE"
+  },
+  "Sony:FocusMode": {
+    "id": "0xb042",
+    "val": "Permanent-AF"
+  },
+  "Sony:AFAreaMode": {
+    "id": "0xb043",
+    "val": "Center"
+  },
+  "Sony:AFIlluminator": {
+    "id": "0xb044",
+    "val": "Auto"
+  },
+  "Sony:Sony_0xb045": {
+    "id": "0xb045",
+    "val": 0
+  },
+  "Sony:Sony_0xb046": {
+    "id": "0xb046",
+    "val": 0
+  },
+  "Sony:JPEGQuality": {
+    "id": "0xb047",
+    "val": "Standard"
+  },
+  "Sony:FlashLevel": {
+    "id": "0xb048",
+    "val": "Normal"
+  },
+  "Sony:ReleaseMode": {
+    "id": "0xb049",
+    "val": "Normal"
+  },
+  "Sony:SequenceNumber": {
+    "id": "0xb04a",
+    "val": "Single"
+  },
+  "Sony:Anti-Blur": {
+    "id": "0xb04b",
+    "val": "On (Shooting)"
+  },
+  "Sony:Sony_0xb04c": {
+    "id": "0xb04c",
+    "val": 1
+  },
+  "Sony:Sony_0xb04d": {
+    "id": "0xb04d",
+    "val": 0
+  },
+  "Sony:Sony_0xb04e": {
+    "id": "0xb04e",
+    "val": 0
+  },
+  "Sony:DynamicRangeOptimizer": {
+    "id": "0xb04f",
+    "val": "Standard"
+  },
+  "Sony:HighISONoiseReduction2": {
+    "id": "0xb050",
+    "val": "Normal"
+  },
+  "Sony:Sony_0xb051": {
+    "id": "0xb051",
+    "val": 0
+  },
+  "Sony:IntelligentAuto": {
+    "id": "0xb052",
+    "val": "Off"
+  },
+  "Sony:Sony_0xb053": {
+    "id": "0xb053",
+    "val": 0
+  },
+  "Sony:WhiteBalance": {
+    "id": "0xb054",
+    "val": "Auto"
+  },
+  "InteropIFD:InteropIndex": {
+    "id": "0x0001",
+    "val": "R98 - DCF basic file (sRGB)"
+  },
+  "InteropIFD:InteropVersion": {
+    "id": "0x0002",
+    "val": "0100"
+  },
+  "PrintIM:PrintIMVersion": {
+    "id": "PrintIMVersion",
+    "val": "0300"
+  },
+  "PrintIM:PrintIM_0x0002": {
+    "id": "0x0002",
+    "val": "0x01000000"
+  },
+  "PrintIM:PrintIM_0x0101": {
+    "id": "0x0101",
+    "val": "0x01000000"
+  },
+  "IFD1:Compression": {
+    "id": "0x0103",
+    "val": "JPEG (old-style)"
+  },
+  "IFD1:Make": {
+    "id": "0x010f",
+    "val": "SONY"
+  },
+  "IFD1:Model": {
+    "id": "0x0110",
+    "val": "DSC-W730"
+  },
+  "IFD1:Orientation": {
+    "id": "0x0112",
+    "val": "Horizontal (normal)"
+  },
+  "IFD1:XResolution": {
+    "id": "0x011a",
+    "val": 72
+  },
+  "IFD1:YResolution": {
+    "id": "0x011b",
+    "val": 72
+  },
+  "IFD1:ResolutionUnit": {
+    "id": "0x0128",
+    "val": "inches"
+  },
+  "IFD1:ModifyDate": {
+    "id": "0x0132",
+    "val": "2026:11:30 19:26:25"
+  },
+  "IFD1:ThumbnailOffset": {
+    "id": "0x0201",
+    "val": 11204
+  },
+  "IFD1:ThumbnailLength": {
+    "id": "0x0202",
+    "val": 7376
+  },
+  "IFD1:ThumbnailImage": {
+    "id": "Exif-ThumbnailImage",
+    "val": "(Binary data 7376 bytes, use -b option to extract)"
+  },
+  "MPF0:MPFVersion": {
+    "id": "0xb000",
+    "val": "0100"
+  },
+  "MPF0:NumberOfImages": {
+    "id": "0xb001",
+    "val": 2
+  },
+  "MPImage1:MPImageFlags": {
+    "id": "0.1",
+    "val": "Representative image, Dependent parent image"
+  },
+  "MPImage1:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage1:MPImageType": {
+    "id": "0.3",
+    "val": "Baseline MP Primary Image"
+  },
+  "MPImage1:MPImageLength": {
+    "id": "0x0004",
+    "val": 5916131
+  },
+  "MPImage1:MPImageStart": {
+    "id": "0x0008",
+    "val": 0
+  },
+  "MPImage1:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 2
+  },
+  "MPImage1:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:MPImageFlags": {
+    "id": "0.1",
+    "val": "Dependent child image"
+  },
+  "MPImage2:MPImageFormat": {
+    "id": "0.2",
+    "val": "JPEG"
+  },
+  "MPImage2:MPImageType": {
+    "id": "0.3",
+    "val": "Large Thumbnail (full HD equivalent)"
+  },
+  "MPImage2:MPImageLength": {
+    "id": "0x0004",
+    "val": 745502
+  },
+  "MPImage2:MPImageStart": {
+    "id": "0x0008",
+    "val": 5916131
+  },
+  "MPImage2:DependentImage1EntryNumber": {
+    "id": "0x000c",
+    "val": 0
+  },
+  "MPImage2:DependentImage2EntryNumber": {
+    "id": "0x000e",
+    "val": 0
+  },
+  "MPImage2:PreviewImage": {
+    "id": "PreviewImage",
+    "val": "(Binary data 745502 bytes, use -b option to extract)"
+  },
+  "Composite:Aperture": {
+    "id": "Exif-Aperture",
+    "val": 3.3
+  },
+  "Composite:ImageSize": {
+    "id": "Exif-ImageSize",
+    "val": "4608x3456"
+  },
+  "Composite:Megapixels": {
+    "id": "Exif-Megapixels",
+    "val": 15.9
+  },
+  "Composite:ShutterSpeed": {
+    "id": "Exif-ShutterSpeed",
+    "val": 1
+  },
+  "Composite:FocalLength35efl": {
+    "id": "Exif-FocalLength35efl",
+    "val": "4.5 mm"
+  },
+  "Composite:LightValue": {
+    "id": "Exif-LightValue",
+    "val": -1.6
+  }
+}]

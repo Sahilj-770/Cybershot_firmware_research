@@ -1,0 +1,22 @@
+# Python & transient artifacts
+.venv/
+__pycache__/
+*.pyc
+
+# Large raw captures / backups / personal media & device-unique serials (keep untouched locally)
+backups/*.bin
+backups/*.img
+evidence/photos/
+evidence/video/
+analysis/binaries/*.jpg
+analysis/binaries/*.mp4
+evidence/exif/DSC00476_exiftool_readonly.json
+evidence/usb/pmhome_REGISTER.url
+evidence/usb/internal_VOLUMEID.IND
+evidence/usb/usb_054c_*.json
+evidence/usb/wpd_054c_*.json
+evidence/usb/scsi_storage_054c_*.json
+evidence/usb/usb_luns_wmi_054c_*.txt
+evidence/usb/*.pcapng
+evidence/firmware/*.bin
+analysis/ghidra/

@@ -1,0 +1,14 @@
+# Changelog — Sony-W730-RE
+
+## 2026-11-30 — Initial Stage 0 & Stage 1 Baseline
+- Audited Windows 11 host (`Build 26300`, `23.29 GB` RAM, `109.84 GB` free) and verified installed toolchain (`Python 3.14.3`, `Git 2.53.0`, `JDK 21.0.9`, `ExifTool 13.64`, `ImHex 1.38.1`, `Wireshark 4.6.10`, `USBPcap 1.5.4`, `UsbTreeView 4.8.0`, `FFmpeg 9.0.1`, `WSL2`).
+- Created full project directory structure and isolated `.venv` inside the project root (`<WORKSPACE_ROOT>`).
+- Initialized `README.md`, `environment.md`, `research_log.md`, `experiment_log.md`, `evidence_inventory.md`, `sources_index.md`, `risk_register.md`, `roadmap.md`, and `changelog.md`.
+- Produced initial Stage 1 technical reports under `research/` (`hardware/architecture_report.md`, `hardware/model_comparison.md`, `firmware/firmware_assessment.md`, `usb/usb_desk_profile.md`).
+- Added strictly read-only Windows USB Hub descriptor probe (`scripts/usb_descriptor_probe.py` with `--test` self-check) and executed `EXP-001`, capturing powered-off/charging USB enumeration (`VID 0x054c`, `PID 0x0831`, Serial `<USB_SERIAL_REDACTED>`) to `evidence/usb/usb_054c_0831_charging.json` (`EV-001`).
+- Executed `EXP-002A` (Mass Storage mode `054C:0704`), archiving USB descriptors, 3-LUN WMI topology (`E:\`, `F:\`, `G:\`), `PMHOME` & `VOLUMEID.IND` artifacts, `MAH00477.MP4`/`.THM`, and `ExifTool`/`ffprobe` baseline dumps (`EV-002` through `EV-013`), and logged `[R-006]`.
+- Added read-only Windows WPD/PTP inspector (`scripts/wpd_ptp_probe.ps1`) and Stage 4 JPEG/MakerNote binary analyzer (`scripts/jpeg_forensics.py`), both verified with self-tests.
+- Executed `EXP-002B` (`PTP/MTP` mode `054C:078C`) and `EXP-003` (Stage 4 forensic sweep on `DSC00478`–`DSC00486` + `MAH00477.MP4`), archiving `EV-014`–`EV-025`, `analysis/binaries/jpeg_forensics_stage4.json`, `research/protocols/ptp_protocol_report.md`, and `research/hardware/stage4_media_pipeline_report.md`; logged `[R-007]` & `[R-008]`.
+- Added strictly read-only SCSI/VBR analyzer (`scripts/scsi_storage_probe.py`) and executed `EXP-004` (Stage 5 MSC SCSI `INQUIRY`, `E:`/`F:`/`G:` VBRs, full 20 MiB `PMHOME` audit, `AVF_INFO` header, `USBPcap` check), archiving `EV-026`, `research/protocols/msc_storage_protocol_report.md`, and logging `[R-009]`.
+- Completed Stage 6 firmware acquisition gate evaluation (`research/firmware/stage6_acquisition_feasibility.md`) and Stages 9–12 capability feasibility / non-invasive roadmap synthesis (`research/hardware/stage9_12_capability_feasibility_matrix.md`), updating `roadmap.md` and `[R-010]`.
+- Implemented Stage 10 non-invasive media enhancement toolkit (`scripts/w730_stage10_enhance.py`), verified `--test`, executed `EXP-005` (`DSC00480` `MPImage2` extraction + `MAH00477.MP4` 2-pass `vidstab`+`hqdn3d` cleanup), and finalized `README.md` and `roadmap.md`.
